@@ -1,0 +1,35 @@
+Lean source commit: 99c37abec37cea01d8a1a0264eff229b7e5b1c24
+Lean tree sha256 (all 9 tracked files): b0e4304affa508ab11cc682831aaf832b14cd4339154e7e50a82607f76708e8b
+Started UTC: 2026-12-29T12:19:09Z
+Build completed successfully (12 jobs).
+'ConvexWellConicalRatio.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.sq_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.mul_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.mul_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.inv_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.div_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.flux_single_crossing_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.flux_single_crossing_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.flux_single_crossing_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.virial_kernel_nonneg_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.virial_kernel_nonneg_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.virial_kernel_strict_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.virial_kernel_strict_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.virial_sign_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.virial_sign_strict_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.homotopy_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.homotopy_strict_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.linear_cone_virial_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.linear_cone_of_integrated_ode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.convex_slope_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.scaling_invariance_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.liouville_centrifugal_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.d3_airy_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.veff_exact_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.interval_div_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.ratio_strict_gt_of_enclosures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexWellConicalRatio.cone_constants_strictly_decreasing_1_to_12' does not depend on any axioms
+'ConvexWellConicalRatio.harmonic_strict_above_cone_1_to_12' does not depend on any axioms
+'ConvexWellConicalRatio.benchmarks_strict_above_cone' does not depend on any axioms
+LEANCHECKER EXIT 0
+Ended UTC: 2026-12-29T12:19:12Z

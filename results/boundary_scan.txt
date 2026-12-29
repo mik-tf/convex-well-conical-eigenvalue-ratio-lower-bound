@@ -1,0 +1,25 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: Sharp Conical Lower Bounds for the Fundamental Eigenvalue Ratio of Symmetric Confining Convex Potentials in All Dimensions
+Date: 2026-12-29
+Status: PASS
+
+1. Hypotheses on Confining Convex Potentials V (Theorems 1 and 2):
+   - Finiteness everywhere on R^d and V(0) = 0, V >= 0, V non-constant: excludes hard-wall infinite barriers (Dirichlet boxes) and flat zero potential V == 0; finiteness + convexity implies local Lipschitz regularity everywhere on R^d (one-sided derivatives V'_-(r) <= V'_+(r) exist everywhere, V' exists a.e.), and V(0) = 0 + V >= 0 + V non-constant forces V(r) >= (V(r_0)/r_0)*r for r >= r_0, so lim_{|x|->inf} V(x) = +inf and r is H_V-form-bounded.
+   - Piecewise-linear / non-C^1 convex corner case: tested explicitly with V(x) = max(0, |x| - 1) (corner at |x| = 1) in cert_convex_cone.c (d = 1, 2, 3) and mpmath_crosscheck.py; all virial and Feynman-Hellmann steps hold using one-sided derivatives H_t^-(s_t) <= h_t <= H_t^+(s_t) without requiring C^1 smoothness.
+   - Evenness in 1D (Theorem 1) and radial symmetry in d >= 2 (Theorem 2): guarantees L^2(R) = L^2_even + L^2_odd decomposition and central node x = 0 for psi_2 (Lemma 2.1), and spherical harmonic decomposition L^2(R^d) = sum_l L^2(r^(d-1) dr) tensor H_l(S^(d-1)) with Brascamp-Lieb radial log-concavity f'' >= 0 on [0, inf) and f'(0) = 0 (Lemma 2.2). Without radial symmetry in d >= 2, anisotropic harmonic oscillators V(x) = sum_i omega_i^2 x_i^2 achieve ratios 1 + 2 min(omega_i)/sum(omega_i) arbitrarily close to 1; asymmetric 1D convex potentials reach |a_2|/|a_1| ~ 1.748 < 2.2950 in the half-line limit and are excluded in Section 5.2.
+
+2. Strict Sector Ordering Boundaries (Lemma 2.2, Theorem 2(a)):
+   - Dimension d = 2 boundary: at d = 2, dipole sector l = 1 has multiplicity d = 2 and centrifugal coefficient L = d - 1 = 1 > 0, while Liouville exponent nu_{2,0}^2 - 1/4 = -1/4 selects the regular Friedrichs branch u_0(0) > 0, u_0'(0) = 0 (checked in cert_convex_cone.c with tail barrier q_tail = -1/(4 R^2) + V(R) - E > 0).
+   - Regularity at r = 0 in conjugated test phi = (u_1/u_0)': u_0, u_1 in C^2([0, inf)) with u_0'(0) = u_1'(0) = 0 and u_0(0) > 0 give phi(r) = O(r) and phi'(r) = O(1), so r^(d-1) u_0^2 phi^2 / r^2 = O(r^(d-1)) is integrable at r = 0 for every d >= 2.
+   - Strict positivity of 2 int r^(d-1) u_0^2 f'' phi^2 dr: Wronskian W(r) > 0 gives phi > 0 everywhere on (0, inf); f'' == 0 everywhere with f'(0) = 0 would force u_0 constant, contradicting u_0 in L^2(R^d).
+
+3. Weighted Flux, Virial Crossing, and Homotopy Boundaries (Lemmas 3.1-3.4):
+   - Bounded or infinite limit R_t(inf) (e.g. quartic well V(r) = r^4 where the local momentum difference sqrt(U_t(r) - a_t) - sqrt(U_t(r) - b_t) is O(r^-2) with O(r^-1) tail integral): Lemma 3.1 proves R_t'(r) > 0 everywhere on (0, inf) from flux integrability + eventual monotonicity without requiring any asymptotic limit assumption on R_t(inf).
+   - Flat zero plateau at t = 0 (e.g. V(r) = max(0, r - 1) on [0, 1]): Lemma 3.2 uses K_t = 2 U_t + r U_t' >= 0 (strictly positive a.e. on [r_0, inf)) to force the unique crossing s_t in (0, inf), and Lemma 3.3 proves H_t^-(s_t) > 0 by contradiction on the right tail so division by h_t > 0 is always valid.
+   - Homotopy parameter t -> 0^+ and t -> +inf: Kato type-(B) analyticity holds on (-V(r_0)/r_0, +inf), ensuring continuity at t = 0^+; unitary dilation r = t^(-1/3) y gives t^(-2/3) a_t >= mu_{0,0}^{(d)} by V >= 0 monotonicity and upper convergence via C_c^inf trial functions.
+   - Equality boundary V(x) = c|x| (c > 0): scaling y = c^(1/3) x leaves lambda_2/lambda_1 invariant (Lean 4 scaling_invariance_ratio); conversely, H_t(r) = h_t a.e. integrates (r^2 V(r))' = 3 c r^2 to V(r) = c r (Lean 4 linear_cone_of_integrated_ode).
+
+4. Exact Constants, Large-d Asymptotics, and Non-Conical Separation (Theorem 2(c), Tables 1-2):
+   - d = 3, l = 0 exact Airy reduction: nu_{3,0} = 1/2 gives nu_{3,0}^2 - 1/4 = 0 (Lean 4 d3_airy_reduction), verified to match |a_1| in both cert_convex_cone.c and mpmath_crosscheck.py.
+   - Large-d asymptotic coefficient: verified analytically via Feynman-Hellmann integration of (2 nu / mu(nu)) <r^-2>_nu from nu_0 = d/2 - 1 to nu_1 = d/2 (yielding 4/(3d), not 2/(3d)) and numerically at d = 20, 40, 80, 160 in mpmath_crosscheck.py.
+   - Strict separation margins: all benchmark non-conical wells (|x|^2, |x|^4, |x|+|x|^2, max(0, |x|-1)) strictly exceed C_d^cone (certified in cert_convex_cone.c, cross-checked in Lean 4 harmonic_strict_above_cone_1_to_12 and benchmarks_strict_above_cone, and verified against six specific paired positive/negative sabotage targets in run_sabotage_suite: swapped 1D |a_1'| endpoints, swapped 3D |a_1| endpoints, wrong m=3 sector for d=3 dipole, false 1D harmonic odd upper threshold <= C_1^cone, false 3D quartic dipole upper threshold <= e_0.hi * C_3^cone, and truncated tail R_max = 2.0).

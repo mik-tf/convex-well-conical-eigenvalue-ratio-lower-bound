@@ -1,0 +1,31 @@
+{
+  "title": "Sharp Conical Lower Bounds for the Fundamental Eigenvalue Ratio of Symmetric Confining Convex Potentials in All Dimensions",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/convex-well-conical-eigenvalue-ratio-lower-bound",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We prove universal sharp lower bounds on the fundamental eigenvalue ratio lambda_2(V)/lambda_1(V) of even (d = 1) and radial (d >= 2) confining convex Schrodinger operators -Delta + V on R^d in all dimensions. In 1D, for every even, non-constant, confining convex potential V >= 0 with V(0) = 0, lambda_2(V)/lambda_1(V) >= |a_1|/|a_1'| = 2.2949779548..., with equality if and only if V(x) = c|x|. In every dimension d >= 2, for every radial confining convex potential V(x) = v(|x|) >= 0 with v(0) = 0, the first excited state lies exclusively in the dipole (l = 1) sector strictly below the first radial overtone, lambda_2(V)/lambda_1(V) >= C_d^cone = mu_{0,1}^(d)/mu_{0,0}^(d) with equality if and only if V(x) = c|x|, and C_d^cone = 1 + (4/3) d^-1 + O(d^-2) as d -> infinity. Core algebraic homotopy, monotonicity, and Liouville lemmas are formalized in standalone Lean 4.36.0, and C_d^cone (d = 1..12) plus benchmark inequalities are interval-certified by an authoritative zero-libm C99 solver and independently cross-checked at high precision.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Schrodinger operator",
+    "convex potential",
+    "eigenvalue ratio",
+    "Airy function",
+    "Brascamp-Lieb log-concavity",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

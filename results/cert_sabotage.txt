@@ -1,0 +1,9 @@
+
+=== Paired Sabotage Suite (6 Targets) ===
+  Test 1 (1D |a1'| upper endpoint passed to lower barrier): CTRL=PASS SAB=REJECTED (OK)
+  Test 2 (d=3 ell=0 lower endpoint passed to upper barrier): CTRL=PASS SAB=REJECTED (OK)
+  Test 3 (wrong sector m=3 claimed as d=3 dipole lower): CTRL=PASS SAB=REJECTED (OK)
+  Test 4 (false claim 1D harmonic odd energy <= C_1^cone): CTRL=PASS SAB=REJECTED (OK)
+  Test 5 (false claim 3D quartic r^4 dipole <= e0.hi * C_3^cone): CTRL=PASS SAB=REJECTED (OK)
+  Test 6 (truncated R_max=2.0 fails tail barrier check): CTRL=PASS SAB=REJECTED (OK)
+ALL 6/6 SABOTAGE TARGETS CLEANLY REJECTED [PASS]

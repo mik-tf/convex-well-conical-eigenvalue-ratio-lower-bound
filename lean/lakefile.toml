@@ -1,0 +1,5 @@
+name = "ConvexWellConicalRatio"
+defaultTargets = ["ConvexWellConicalRatio"]
+
+[[lean_lib]]
+name = "ConvexWellConicalRatio"

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Sharp Conical Lower Bounds for the Fundamental Eigenvalue Ratio of Symmetric Confining Convex Potentials in All Dimensions"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-29
+version: "1.0"
+repository-code: "https://github.com/mik-tf/convex-well-conical-eigenvalue-ratio-lower-bound"
+license: CC-BY-4.0
+keywords:
+  - Schrodinger operator
+  - convex potential
+  - eigenvalue ratio
+  - Airy function
+  - Brascamp-Lieb log-concavity
+  - dilation virial identity
+  - Lean 4
