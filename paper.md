@@ -2,7 +2,7 @@
 title: "Sharp Conical Lower Bounds for the Fundamental Eigenvalue Ratio of Symmetric Confining Convex Potentials in All Dimensions"
 author: "Michaël Perreault"
 description: "Universal sharp lower bounds on the fundamental eigenvalue ratio lambda_2(V)/lambda_1(V) of even (d = 1) and radial (d >= 2) confining convex Schrödinger operators -Delta + V on R^d in all dimensions, proved via Brascamp-Lieb log-concavity, conjugated radial-to-angular operator comparison, and a direct dilation-virial homotopy with exact equality characterization V(x) = c|x|."
-date: "2026-12-29"
+date: "2026-12-30"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15 (primary); 35J10, 34L15, 81Q10 (secondary).
 
-*Version 1.0, 2026-12-29. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25774926](https://doi.org/10.5281/zenodo.25774926). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -386,7 +386,7 @@ Each of these three extensions lies outside the single-crossing virial-homotopy 
 
 # Code and data availability {#sec.data}
 
-The code and data are archived at https://github.com/mik-tf/convex-well-conical-eigenvalue-ratio-lower-bound; the archived DOI is added in version 1.0.1. All C99 and Python verification scripts (`code/cert_convex_cone.c`, `code/replay.sh`, `code/mpmath_crosscheck.py`), figure generation scripts (`figures/make_figures.py`), standalone Lean 4.36.0 files (`lean/`), archived check outputs (`results/`), and the plain-language companion introduction (`intro/intro.md`) accompany this manuscript in the repository.
+The code and data are archived at https://github.com/mik-tf/convex-well-conical-eigenvalue-ratio-lower-bound (DOI: 10.5281/zenodo.25774926). All C99 and Python verification scripts (`code/cert_convex_cone.c`, `code/replay.sh`, `code/mpmath_crosscheck.py`), figure generation scripts (`figures/make_figures.py`), standalone Lean 4.36.0 files (`lean/`), archived check outputs (`results/`), and the plain-language companion introduction (`intro/intro.md`) accompany this manuscript in the repository.
 
 # Acknowledgements {#sec.ack}
 

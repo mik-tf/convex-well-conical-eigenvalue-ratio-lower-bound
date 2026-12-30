@@ -2,7 +2,7 @@
 title: "Conical Wells: Why the Sharp Cone Minimizes the Fundamental Energy Ratio of Symmetric Convex Potentials"
 author: "Michaël Perreault"
 description: "A plain-English introduction to sharp conical lower bounds for the fundamental eigenvalue ratio of symmetric confining convex potentials across all dimensions: why the linear cone V(x) = c|x| sets the universal floor for even 1D wells and radial wells in every dimension d >= 2, and why the dipole oscillation always precedes the first radial overtone."
-date: "2026-12-29"
+date: "2026-12-30"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -31,7 +31,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15 (primary); 35J10, 34L15, 81Q10 (secondary).
 
-*Version 1.0, 2026-12-29. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25774926](https://doi.org/10.5281/zenodo.25774926). Preprint. CC BY 4.0.*
 
 # The shape of a quantum bowl {#sec.bowl}
 

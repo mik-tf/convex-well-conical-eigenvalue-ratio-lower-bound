@@ -1,8 +1,10 @@
 # Sharp Conical Lower Bounds for the Fundamental Eigenvalue Ratio of Symmetric Confining Convex Potentials in All Dimensions
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25774926.svg)](https://doi.org/10.5281/zenodo.25774926)
+
 Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
-*Version 1.0, 2026-12-29. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-30. DOI: [10.5281/zenodo.25774926](https://doi.org/10.5281/zenodo.25774926). Preprint. CC BY 4.0.*
 
 Universal sharp lower bounds on the fundamental eigenvalue ratio $\lambda_2(V)/\lambda_1(V)$ of even ($d = 1$) and radial ($d \ge 2$) confining convex Schrödinger operators $H_V = -\Delta + V$ on $\mathbb{R}^d$ in all dimensions $d \ge 1$, together with strict angular-momentum sector ordering and exact equality characterization $V(x) = c|x|$.
 
